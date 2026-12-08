@@ -9,7 +9,7 @@ const CONFIG = {
   domain: "ecologicscleaning.co.uk",
   phoneDisplay: "0800 274 0077",
   phoneRaw: "08002740077",
-  email: "info@ecologicscleaning.co.uk",
+  email: "ecosteamclean1@gmail.com",
   areaShort: "Bromsgrove · Birmingham",
   areaLong: "Bromsgrove, Birmingham & the West Midlands",
   hours: "Mon–Sun · 8am – 8pm",
