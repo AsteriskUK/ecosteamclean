@@ -46,6 +46,8 @@ for (const p of posts) {
   let h = tpl
     .replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(title)}</title>`)
     .replace(/<meta name="description"[^>]*>/, `<meta name="description" content="${esc(desc)}">`)
+    // post.html (admin/preview template) is noindex; the static article pages must be indexable.
+    .replace(/<meta name="robots"[^>]*>/, `<meta name="robots" content="index,follow">`)
     .replace('<link rel="preconnect" href="https://fonts.googleapis.com">', head + '<link rel="preconnect" href="https://fonts.googleapis.com">')
     .replace('href="css/', 'href="../css/').replace('src="js/site.js"', 'src="../js/site.js"').replace('src="js/blog.js"', 'src="../js/blog.js"')
     .replace('data-root=""', `data-root="../" data-slug="${p.slug}"`);
