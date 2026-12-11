@@ -9,6 +9,324 @@ const POSTS_KEY = "esc_posts";
 /* ---------- Seed articles ---------- */
 const SEED_POSTS = [
   {
+    slug: "pet-urine-odour-carpet-sofa",
+    image: "assets/photos/blog-pet-urine.jpg",
+    title: "How to Get Pet Urine and Odours Out of Carpet and Sofas (What Actually Works)",
+    category: "Stain Removal",
+    author: "The Ecologics Team",
+    date: "2026-12-11",
+    read: 4,
+    excerpt: "Pet urine can be treated successfully, but many popular home remedies make it worse. Here is what to do straight away, which DIY fixes to avoid, and when to call a professional.",
+    body: `
+<p>Every pet owner knows the moment: you spot a damp patch on the carpet or smell something off from the sofa. Pet urine can be treated successfully, but many popular home remedies make it worse. Here's what actually works.</p>
+
+<h2>Why the smell lingers</h2>
+<p>Urine contains uric acid crystals, which don't dissolve in water and can release odour again when damp. It also soaks down into the carpet backing, underlay or sofa filling, so the visible stain is only part of the problem. Pets can smell it too, which is why they often return to the same spot.</p>
+
+<h2>What to do straight away</h2>
+<ul class="bul">
+  <li><strong>Blot, don't rub.</strong> Press clean paper towels or a cloth firmly onto the area. Rubbing pushes urine deeper.</li>
+  <li><strong>Keep blotting</strong> with fresh cloths until no more moisture comes up.</li>
+  <li><strong>Dilute lightly</strong> with a little cool water, then blot again. Don't soak it.</li>
+  <li><strong>Use an enzymatic pet cleaner.</strong> Follow the label and test a hidden area first.</li>
+  <li><strong>Air dry.</strong> Open a window and keep your pet away until it's fully dry.</li>
+</ul>
+<p><strong>On sofas:</strong> check the care label (W, S, WS or X) first, blot gently, and avoid soaking the fabric. If urine has reached the cushion foam, home cleaning rarely reaches it.</p>
+
+<h2>DIY fixes to avoid</h2>
+<ul class="bul">
+  <li><strong>Ammonia-based cleaners.</strong> They smell like urine and can encourage repeat marking.</li>
+  <li><strong>Air fresheners and sprays.</strong> They mask the smell but don't remove the source.</li>
+  <li><strong>Too much water or product.</strong> It pushes urine deeper and leaves residue.</li>
+  <li><strong>Heavy use of vinegar or bicarbonate of soda.</strong> It can leave residue and won't break down old urine crystals.</li>
+  <li><strong>Steam or hot water before treatment.</strong> Heat can set the stain and smell into the fibres.</li>
+</ul>
+<blockquote>Tip: A small UV torch in a dark room can help you find hidden spots, as urine often glows.</blockquote>
+
+<h2>When to call a professional</h2>
+<p>Call in the experts if:</p>
+<ul class="bul">
+  <li>The smell keeps coming back</li>
+  <li>The stain is old or has been treated before</li>
+  <li>Your pet keeps returning to the same spot</li>
+  <li>The urine has soaked into the underlay or cushion</li>
+  <li>Large areas are affected</li>
+  <li>There are children, allergies or asthma in the home</li>
+</ul>
+<p>At Ecologics Cleaning, we pre-treat affected areas, then use eco-friendly steam cleaning to deep clean the fibres and lift odour-causing residues. Our products are non-toxic and safe for families and pets.</p>
+
+<h2>Quick FAQs</h2>
+<h3>How long does it take to dry?</h3>
+<p>Usually a few hours.</p>
+
+<h2>Need help with pet odours?</h2>
+<p>If the smell won't budge, don't keep layering products on top. We offer professional <a class="inline" href="../services/stain-removal.html">stain and odour removal</a> for carpets, rugs and upholstery across Bromsgrove, Birmingham and the West Midlands.</p>
+<p><strong>Get a free, no-obligation quote:</strong> <a class="inline" href="../contact.html">request a quote online</a>.</p>
+`
+  },
+  {
+    slug: "how-to-clean-a-mattress-dust-mites",
+    image: "assets/photos/blog-mattress.jpg",
+    title: "How to Clean a Mattress and Get Rid of Dust Mites: A Guide for Allergy Sufferers",
+    category: "Mattress Care",
+    author: "The Ecologics Team",
+    date: "2026-12-10",
+    read: 4,
+    excerpt: "If you wake up sneezing or with itchy eyes, your mattress could be part of the problem. Here is what builds up in a mattress, how often to clean it and how to do it properly.",
+    body: `
+<p>We spend about a third of our lives in bed, yet the mattress is one of the least-cleaned items in the home. If you wake up sneezing or with itchy eyes, your mattress could be part of the problem. Here's how to clean it properly.</p>
+
+<h2>What builds up in a mattress?</h2>
+<p>Over time, mattresses collect dead skin cells, sweat, body oils, dust, pollen, pet dander, spills and dust mites. Mites feed on skin cells and thrive in warm, humid places. It's their droppings and body fragments, not the mites themselves, that trigger allergy symptoms like sneezing, itchy eyes and a blocked nose.</p>
+<p>Having dust mites doesn't mean your home is dirty, as almost every home has them. The aim is to reduce them, not eliminate them. If you suspect an allergy or have asthma, speak to your GP or pharmacist.</p>
+
+<h2>How often should you clean it?</h2>
+<ul class="bul">
+  <li><strong>Weekly:</strong> wash bedding</li>
+  <li><strong>Monthly:</strong> vacuum the mattress</li>
+  <li><strong>Every 3 months:</strong> air it, rotate if the manufacturer advises, and spot-clean marks</li>
+  <li><strong>Every 6 to 12 months:</strong> deep clean, or more often with allergies, pets, children or night sweats</li>
+</ul>
+
+<h2>How to clean a mattress at home</h2>
+<ul class="bul">
+  <li><strong>Strip the bed</strong> and wash all bedding and the protector.</li>
+  <li><strong>Vacuum thoroughly</strong> with the upholstery attachment, ideally with a HEPA-filter vacuum. Go slowly over the seams and edges.</li>
+  <li><strong>Spot-treat stains.</strong> Dab (never rub) with mild detergent in cool water, then blot with a damp cloth. Don't soak.</li>
+  <li><strong>Deodorise.</strong> Sprinkle bicarbonate of soda, leave for a few hours, then vacuum it up.</li>
+  <li><strong>Air it out.</strong> Let it dry fully before remaking the bed.</li>
+</ul>
+
+<h2>Wash your bedding properly</h2>
+<p>Bedding is a major source of mites, so wash sheets and pillowcases weekly if you have allergies. Wash at 60°C where the care label allows, and dry fully.</p>
+
+<h2>Mistakes to avoid</h2>
+<ul class="bul">
+  <li><strong>Soaking the mattress,</strong> which can lead to damp and mould</li>
+  <li><strong>Harsh chemicals,</strong> which can irritate skin and airways</li>
+  <li><strong>Ignoring the care label,</strong> especially on memory foam</li>
+  <li><strong>Remaking the bed</strong> on a damp mattress</li>
+  <li><strong>Relying on sprays,</strong> which only mask smells</li>
+</ul>
+<blockquote>Tip: Dust mites love humidity, so ventilate your bedroom daily and avoid drying laundry in there. A washable mattress protector also helps, and allergy-proof covers are worth considering for a confirmed dust mite allergy.</blockquote>
+
+<h2>How professional steam cleaning helps</h2>
+<p>Home cleaning only reaches the surface. At Ecologics Cleaning, we use eco-friendly steam cleaning with powerful extraction to deep clean the mattress. It lifts dirt, sweat residue and allergens, and removes moisture so the mattress dries faster. Our products are non-toxic and safe for families and pets.</p>
+<p>No method removes every mite or allergen, but regular professional cleaning combined with good bedding habits can make a real difference.</p>
+<p>Consider a professional clean if:</p>
+<ul class="bul">
+  <li>Someone has allergies, asthma or sensitive skin</li>
+  <li>Pets sleep on the bed</li>
+  <li>There are stains or odours</li>
+  <li>You've bought a second-hand mattress or are moving</li>
+  <li>It's been over a year since the last deep clean</li>
+</ul>
+
+<h2>Quick FAQs</h2>
+<h3>Can you get rid of dust mites completely?</h3>
+<p>No. The goal is to reduce them through washing, cleaning, ventilation and protectors.</p>
+
+<h2>Wake up to a fresher bed</h2>
+<p>If your mattress is overdue a deep clean, we can help. We offer professional <a class="inline" href="../services/curtain-mattress-cleaning.html">mattress cleaning</a> across Bromsgrove, Birmingham and the West Midlands, using non-toxic, eco-friendly methods.</p>
+<p><strong>Get a free, no-obligation quote:</strong> <a class="inline" href="../contact.html">request a quote online</a>.</p>
+`
+  },
+  {
+    slug: "rug-care-wool-persian-synthetic",
+    image: "assets/photos/blog-rug-care.jpg",
+    title: "Rug Care 101: How to Clean Wool, Persian and Synthetic Rugs Safely",
+    category: "Rug Care",
+    author: "The Ecologics Team",
+    date: "2026-12-09",
+    read: 4,
+    excerpt: "The wrong cleaning method can ruin a good rug in an afternoon. Here is how to tell what your rug is made of, how to care for each type, and when to leave it to a specialist.",
+    body: `
+<p>A good rug can last decades, but the wrong cleaning method can ruin it in an afternoon. Rugs come in many fibres and dyes, and what is safe for one can damage another. Here's how to look after yours.</p>
+
+<h2>Know what your rug is made of</h2>
+<ul class="bul">
+  <li><strong>Check the label.</strong> Machine-made rugs usually list the fibre and care advice on the back.</li>
+  <li><strong>Look at the back.</strong> Hand-knotted rugs show the pattern and tiny knots on the reverse.</li>
+  <li><strong>Feel the pile.</strong> Wool is soft and springy, synthetics feel smoother and more uniform, and silk has a fine sheen.</li>
+</ul>
+<p>If you're unsure, treat it as delicate and get advice before using any wet cleaning.</p>
+
+<h2>Everyday care for any rug</h2>
+<ul class="bul">
+  <li>Vacuum once or twice a week, using suction only on wool and delicate rugs</li>
+  <li>Occasionally vacuum the back to remove trapped grit</li>
+  <li>Rotate every 3 to 6 months to even out wear and fading</li>
+  <li>Use a rug pad and avoid direct sunlight</li>
+  <li>Blot spills straight away, and never rub</li>
+</ul>
+
+<h2>Caring for each type</h2>
+<p><strong>Wool rugs:</strong> Blot spills and use a mild, wool-safe cleaner after testing a hidden spot. Avoid harsh cleaners, hot water, scrubbing and over-wetting, which can cause felting and shrinkage.</p>
+<p><strong>Persian and hand-knotted rugs:</strong> These are delicate and often valuable. Natural dyes can bleed, cotton foundations can shrink, and over-wetting can cause browning. Stick to gentle vacuuming and blotting, and leave anything more to a specialist.</p>
+<p><strong>Synthetic rugs:</strong> These are the easiest to maintain. Blot spills with a little washing-up liquid in cool water, then rinse with a damp cloth and blot dry. Watch out for heat, latex backing and cheap dyes that run.</p>
+
+<h2>The colour-run test</h2>
+<p>Before using any liquid, press a damp white cloth on a hidden corner for about 30 seconds. If any colour transfers, don't wet clean. Red, blue and deep dyes are the most likely to bleed.</p>
+
+<h2>Why you shouldn't soak a rug</h2>
+<p>Soaking can cause damp smells and mould, shrinking, dye bleed, browning and damage to latex backing. Thick rugs hold water for a long time, which is why moisture control matters.</p>
+
+<h2>How often to clean</h2>
+<ul class="bul">
+  <li><strong>Vacuum:</strong> once or twice a week</li>
+  <li><strong>Professional clean:</strong> every 12 to 24 months, or sooner with pets, children, allergies or heavy use</li>
+  <li><strong>Spills:</strong> treat straight away</li>
+</ul>
+
+<h2>When to call a professional</h2>
+<ul class="bul">
+  <li>The rug is hand-knotted, antique, silk or valuable</li>
+  <li>You don't know the fibre, or the dye might run</li>
+  <li>There's a pet stain or lingering odour</li>
+  <li>The rug is heavily soiled, large or hard to dry</li>
+  <li>You see fading or browning after a spill</li>
+</ul>
+<p>At Ecologics Cleaning, we check each rug's fibre and dye stability before choosing a method. We use non-toxic, eco-friendly products that are safe for families and pets, with careful moisture control so your rug dries properly.</p>
+
+<h2>Quick FAQs</h2>
+<h3>Can I steam clean my rug at home?</h3>
+<p>Some synthetic rugs tolerate it, but wool, silk and hand-knotted rugs can be damaged by heat and moisture. Check the label or ask a professional.</p>
+
+<h2>Looking after a rug you love?</h2>
+<p>Whether it's a family heirloom or a new living room rug, we can help. We provide professional <a class="inline" href="../services/rug-cleaning.html">rug cleaning</a> across Bromsgrove, Birmingham and the West Midlands.</p>
+<p><strong>Get a free, no-obligation quote:</strong> <a class="inline" href="../contact.html">request a quote online</a>.</p>
+`
+  },
+  {
+    slug: "spring-cleaning-checklist-uk",
+    image: "assets/photos/blog-spring-cleaning.jpg",
+    title: "Spring Cleaning Checklist for UK Homes: What to Deep Clean and What to Hire Out",
+    category: "Deep Cleaning",
+    author: "The Ecologics Team",
+    date: "2026-12-08",
+    read: 4,
+    excerpt: "After a long, damp UK winter, most homes need a reset. Here is a room-by-room checklist of what to do yourself, what to hire out, and a simple 4-week plan.",
+    body: `
+<p>After a long, damp UK winter, most homes need a reset. A full deep clean can feel overwhelming, but not every job needs doing yourself. Do the quick wins over a weekend, and leave the heavy jobs to professionals.</p>
+
+<h2>Before you start</h2>
+<ul class="bul">
+  <li><strong>Declutter first.</strong> Clearing surfaces makes cleaning much faster.</li>
+  <li><strong>Work top to bottom.</strong> Dust falls, so finish with the floors.</li>
+  <li><strong>Open the windows</strong> for fresh air and faster drying.</li>
+  <li><strong>Use gentle, eco-friendly products,</strong> especially around children, pets and allergies.</li>
+</ul>
+
+<h2>Room-by-room checklist</h2>
+<h3>Whole house</h3>
+<ul class="bul">
+  <li><em>DIY:</em> Dust ceilings, light fittings and skirting boards, wipe switches and door handles, wash windows and mirrors, and vacuum under furniture.</li>
+  <li><em>Hire out:</em> Deep carpet, upholstery, curtain and rug cleaning.</li>
+</ul>
+<h3>Living room</h3>
+<ul class="bul">
+  <li><em>DIY:</em> Dust shelves and electronics, vacuum sofa crevices, and wash cushion covers and throws.</li>
+  <li><em>Hire out:</em> Carpets, sofas and rugs. Winter leaves deep dirt that vacuuming can't lift.</li>
+</ul>
+<h3>Kitchen</h3>
+<ul class="bul">
+  <li><em>DIY:</em> Clear out cupboards and the fridge, degrease the hob and extractor, clean the oven, descale the kettle, and mop the floor.</li>
+  <li><em>Hire out:</em> A professional oven clean, if you'd rather skip it.</li>
+</ul>
+<h3>Bathroom</h3>
+<ul class="bul">
+  <li><em>DIY:</em> Descale taps and screens, scrub grout, clean the toilet thoroughly, treat mould early, and wash bath mats.</li>
+  <li><em>Hire out:</em> A deep clean if limescale or mould is stubborn.</li>
+</ul>
+<h3>Bedrooms</h3>
+<ul class="bul">
+  <li><em>DIY:</em> Wash all bedding, declutter wardrobes, dust surfaces, and vacuum under the bed.</li>
+  <li><em>Hire out:</em> Mattress, carpet and curtain cleaning. These collect sweat, dust and allergens, so they matter most if anyone has allergies.</li>
+</ul>
+<h3>Hallway</h3>
+<ul class="bul">
+  <li><em>DIY:</em> Clean the front door, wash the doormat, and mop hard floors.</li>
+  <li><em>Hire out:</em> Hallway carpets, which take the heaviest traffic.</li>
+</ul>
+
+<h2>A simple 4-week plan</h2>
+<ul class="bul">
+  <li><strong>Week 1:</strong> Declutter, dust high areas and wash windows.</li>
+  <li><strong>Week 2:</strong> Kitchen and bathroom.</li>
+  <li><strong>Week 3:</strong> Bedrooms and soft furnishings, and book your professional cleans.</li>
+  <li><strong>Week 4:</strong> Finishing touches and floors.</li>
+</ul>
+<blockquote>Spring is busy for cleaning companies, so book early.</blockquote>
+
+<h2>Keep it clean all year</h2>
+<p>Take shoes off at the door, vacuum high-traffic areas weekly, wipe spills straight away, wash bedding weekly, and book a professional carpet and upholstery clean once or twice a year.</p>
+
+<h2>Quick FAQs</h2>
+<h3>Is steam cleaning safe for families and pets?</h3>
+<p>Yes, with non-toxic products. Keep them off treated areas until fully dry.</p>
+
+<h2>Let us take care of the hard jobs</h2>
+<p>Do the quick jobs yourself and leave the heavy ones to us. Ecologics Cleaning offers eco-friendly <a class="inline" href="../services/deep-cleaning.html">deep cleaning</a>, plus carpet, upholstery, rug, curtain and mattress cleaning across Bromsgrove, Birmingham and the West Midlands, using non-toxic products that are safe for families and pets.</p>
+<p><strong>Get a free, no-obligation quote:</strong> <a class="inline" href="../contact.html">request a quote online</a>.</p>
+`
+  },
+  {
+    slug: "why-is-my-carpet-dirty-again-so-fast",
+    image: "assets/photos/blog-carpet-dirty.jpg",
+    title: "Why Is My Carpet Dirty Again So Fast? 6 Common Causes (and Fixes)",
+    category: "Carpet Care",
+    author: "The Ecologics Team",
+    date: "2026-12-07",
+    read: 4,
+    excerpt: "Dirty patches creeping back a few weeks after a clean? It is rarely random. Here are the six most common causes, from product residue to wicking, and how to fix each one.",
+    body: `
+<p>You've just had your carpets cleaned, and a few weeks later the dirty patches are creeping back. It's one of the most common complaints we hear, and it's rarely random. Here are the six most common causes and how to fix them.</p>
+
+<h2>1. Cleaning product residue</h2>
+<p>Some carpet shampoos and DIY solutions leave a sticky residue that attracts dirt like a magnet. Signs include a stiff or tacky feel, and traffic areas darkening quickly.</p>
+<p><strong>Fix:</strong> Use as little product as possible, avoid strong foaming shampoos, and choose a professional who rinses and extracts thoroughly.</p>
+
+<h2>2. Wicking (stains that come back)</h2>
+<p>If a spill soaked into the backing or underlay, moisture can carry the stain back up to the surface as the carpet dries.</p>
+<p><strong>Fix:</strong> Blot rather than soak, and dry the area quickly with good airflow. Placing a clean white towel on top, weighed down, can help draw moisture up. For recurring marks, get a professional to treat them, and check for leaks if the same spot keeps returning.</p>
+
+<h2>3. Heavy traffic and everyday habits</h2>
+<p>Hallways, stairs and doorways take the most wear. Outdoor shoes bring in soil and grime, and wet UK weather makes it worse.</p>
+<p><strong>Fix:</strong> Take shoes off at the door, use good doormats, put runners in busy areas, and vacuum those spots more often.</p>
+
+<h2>4. Not vacuuming enough (or well enough)</h2>
+<p>Dry soil settles at the base of the fibres and grinds in with every step. A full bag, clogged filter or weak machine leaves dirt behind.</p>
+<p><strong>Fix:</strong> Vacuum busy areas several times a week and the rest weekly. Go slowly, empty the bin often, and clean filters and brushes.</p>
+
+<h2>5. Unprotected carpet</h2>
+<p>Without protection, spills and dirt soak in and cling more quickly.</p>
+<p><strong>Fix:</strong> Ask about a carpet protector after a professional clean. It gives you more time to blot spills and makes everyday soil easier to remove, though it isn't stain-proof and needs refreshing over time.</p>
+
+<h2>6. The carpet wasn't properly cleaned before</h2>
+<p>Surface cleaning can leave deep dirt behind, and it returns as the fibres move. Poor extraction, rushed cleaning, no pre-treatment or slow drying can all cause the carpet to get dirty again.</p>
+<p><strong>Fix:</strong> Choose a professional who pre-vacuums, pre-treats, cleans thoroughly and extracts well. Ask what products they use and whether they leave residue.</p>
+
+<h2>How often should carpets be cleaned?</h2>
+<ul class="bul">
+  <li><strong>Most homes:</strong> every 12 months</li>
+  <li><strong>Homes with pets, children or allergies:</strong> every 6 to 9 months</li>
+  <li><strong>After spills:</strong> as soon as possible</li>
+</ul>
+<p>See our guide on <a class="inline" href="how-often-should-you-clean-your-carpets.html">how often you should really clean your carpets</a>.</p>
+
+<h2>Our residue-free approach</h2>
+<p>At Ecologics Cleaning, we use eco-friendly, non-toxic products and steam cleaning with powerful extraction, so dirt and moisture are lifted out rather than left behind. We pre-treat stains and traffic lanes, and control moisture so carpets dry quickly. Results depend on the carpet type, age and condition, and we'll always be honest about what's achievable.</p>
+
+<h2>Quick FAQs</h2>
+<h3>Why does my carpet look dirty days after cleaning?</h3>
+<p>Usually product residue, wicking from deeper dirt or damp, or dirt that wasn't removed from the base of the pile.</p>
+
+<h2>Ready for carpets that stay cleaner for longer?</h2>
+<p>If your carpets get dirty again too quickly, we can help find out why and put it right. We offer professional eco-friendly <a class="inline" href="../services/carpet-cleaning.html">carpet cleaning</a> across Bromsgrove, Birmingham and the West Midlands.</p>
+<p><strong>Get a free, no-obligation quote:</strong> <a class="inline" href="../contact.html">request a quote online</a>.</p>
+`
+  },
+  {
     slug: "eco-cleaning-myths-costing-you-time-and-money",
     image: "assets/photos/blog-eco.jpg",
     title: "5 Eco-Cleaning Myths That Are Actually Costing You Time (and Money)",
