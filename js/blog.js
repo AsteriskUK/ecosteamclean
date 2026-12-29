@@ -9,6 +9,50 @@ const POSTS_KEY = "esc_posts";
 /* ---------- Seed articles ---------- */
 const SEED_POSTS = [
   {
+    slug: "office-cleaning-checklist",
+    image: "assets/photos/svc-commercial-cleaning.jpg",
+    title: "Office Cleaning Without the Disruption: A Practical Checklist",
+    category: "Commercial Cleaning",
+    author: "The Ecologics Team",
+    date: "2026-12-29",
+    read: 4,
+    excerpt: "The hard part of office cleaning is often finding a time when the spaces that need attention are free. Here is how to decide what needs cleaning and when, before you book a commercial clean.",
+    body: `
+<p>The reception carpet needs a deep clean, but visitors are due first thing. The meeting room chairs could do with a refresh, but the room is booked all afternoon. The tricky part of office cleaning is often finding a time when the spaces that need attention are free.</p>
+<p>A good plan starts with two questions: what actually needs cleaning, and when can you take that space out of use? Here’s how to answer both before you book a commercial clean.</p>
+
+<h2>Walk the office as a visitor would</h2>
+<p>Start at the front door and follow the route a visitor takes to reception or the meeting room. Look at the carpet just inside the entrance, the paths people walk most often and the chairs visitors sit on. It’s an easy way to spot what needs attention first without putting the whole office on the list.</p>
+<p>Next, walk the routes your team uses during a normal day. A corridor between desks and meeting rooms may get more foot traffic than a larger room that’s rarely booked. Look for dull tracks in the carpet, marks on upholstered seating and hard surfaces you want included in the clean.</p>
+
+<h2>Make a list by area, not just by room</h2>
+<p>“Clean the meeting room” could mean the carpet, the chairs or both. A short list that names the areas and surfaces makes it easier to agree what’s included in your quote. For example:</p>
+<ul class="bul">
+  <li><strong>Entrance and reception:</strong> Note any visible marks on the carpet and list the fabric chairs or sofas that need cleaning.</li>
+  <li><strong>Corridors and shared walkways:</strong> Point out the busiest routes and flag any that need to stay open.</li>
+  <li><strong>Meeting rooms:</strong> List the rooms that need carpet cleaning, upholstery cleaning or both, and note when each room is next booked.</li>
+  <li><strong>Other shared areas:</strong> Flag any hard surfaces you’d like included so they can be considered during the site survey.</li>
+</ul>
+<p>If you’re not sure where to start, pick the areas you’d most like to see a difference in. That gives the cleaning team a clear set of priorities to work from.</p>
+
+<h2>Plan around when you need the space back</h2>
+<p>Work backwards from the next time each area needs to be used. If reception opens first thing on Monday, consider whether an evening or weekend slot gives the carpet enough time to dry before visitors arrive. If a corridor is the only route between two parts of the office, prioritise a slot when staff won’t need to cross it.</p>
+<p>Carpet drying time can vary with the pile and ventilation, so don’t plan to reopen a room the moment the cleaning is finished. During the site survey, talk through which areas need to be ready first and whether it makes sense to clean them in stages.</p>
+
+<h2>Decide what needs a one-off clean and what needs regular attention</h2>
+<p>A one-off deep clean makes sense when you have a specific list to tackle, such as a tired reception carpet and marked meeting room chairs. A recurring commercial cleaning contract is worth considering when the same busy areas keep coming back onto the list.</p>
+<p>At Ecologics Cleaning, we assess the premises before putting together a plan and quote. We offer carpet and upholstery steam cleaning and commercial deep cleans, with one-off visits or recurring schedules built around how you use the space.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Can you clean our office outside business hours?</h3>
+<p>Yes. We can schedule commercial cleaning before opening, after closing or at weekends. The right slot depends on when we can access the space and when you need it back.</p>
+<h3>Can carpets and office chairs be cleaned on the same visit?</h3>
+<p>Yes. We can include both carpet and upholstery cleaning in the same plan. The site survey is a good time to point out the chairs you want cleaned and any rooms that need to be available first.</p>
+
+<p><strong>Planning an office clean in Bromsgrove, Birmingham or the West Midlands? Call Ecologics Cleaning on <a class="inline" href="tel:08002740077">0800 274 0077</a> for a free <a class="inline" href="../services/commercial-cleaning.html">commercial cleaning</a> quote.</strong></p>
+`
+  },
+  {
     slug: "pet-urine-odour-carpet-sofa",
     image: "assets/photos/blog-pet-urine.jpg",
     title: "How to Get Pet Urine and Odours Out of Carpet and Sofas (What Actually Works)",
